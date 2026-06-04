@@ -10,6 +10,7 @@ plugins:
   - jekyll-seo-tag
 
 header_pages:
+  - recipes.md
   - about.md
 
 show_excerpts: true
